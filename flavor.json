@@ -147,7 +147,7 @@
           "alreadyUsedSuperPower": "You've used your resurrection powers."
         },
         "mayorVote": {
-          "instructions": "Rig the elections to supersede none-politicians.",
+          "instructions": "Rig the elections to supersede non-politicians.",
           "usePower": "Rig the elections",
           "doNotUsePower": "Do nothing",
           "confirmVote": "Confirm",
@@ -333,7 +333,7 @@
         "Vampire": {
           "expired": [
             "You are dead...again. See you in hell.",
-            "I hope you enjoy eternal damnnation, because yer dead."
+            "I hope you enjoy eternal damnation, because yer dead."
           ]
         },
         "Cullen": {
@@ -349,31 +349,31 @@
             "You may be dead, but your sacrifices (and bad breath) will never be forgotten"
           ],
           "notExpired": [
-            "You've beaten the odds against these oversized mosquito!"
+            "You've beaten the odds against these oversized mosquitoes!"
           ]
         },
         "Priest": {
           "expired": ["You're dead, but hey your friends won"],
           "notExpired": [
-            "You've beaten the odds against these oversized mosquito!"
+            "You've beaten the odds against these oversized mosquitoes!"
           ]
         },
         "Mayor": {
           "expired": ["You're dead, but hey your friends won"],
           "notExpired": [
-            "You've beaten the odds against these oversized mosquito!"
+            "You've beaten the odds against these oversized mosquitoes!"
           ]
         },
         "Librarian": {
           "expired": ["You're dead, but hey your friends won"],
           "notExpired": [
-            "You've beaten the odds against these oversized mosquito!"
+            "You've beaten the odds against these oversized mosquitoes!"
           ]
         },
         "Human Person": {
           "expired": ["You're dead, but hey your friends won"],
           "notExpired": [
-            "You've beaten the odds against these oversized mosquito!"
+            "You've beaten the odds against these oversized mosquitoes!"
           ]
         }
       }
@@ -653,7 +653,7 @@
       "vampireKilled": [
         "The bloodless body of {murderedPlayer} was discovered",
         "{murderedPlayer} was killed last night.",
-        "{murderedPlayer}' is dead."
+        "{murderedPlayer} is dead."
       ],
       "cullenUpdates": {
         "expired": [
