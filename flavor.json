@@ -61,7 +61,7 @@
       "afterClick": "Waiting for rest of players",
       "description": {
         "Vampire": "Each night the Vampires can select one non-vampire to attack if there are multiple vampires, in the event of a tie, nobody dies",
-        "Cullen": "A vegetarian vampire who wins and loses with the humans. If given garlic, there is a chance the CUllen will die or become a vampire.  If a vampire attacks the Cullen, they will fend them off.",
+        "Cullen": "A vegetarian vampire who wins and loses with the humans. If given garlic, there is a chance the Cullen will die or become a vampire.  If a vampire attacks the Cullen, they will fend them off.",
         "Garlic Farmer": "Garlic farmers give out garlic at night.  They have enough garlic to give out one to every player. If a human player receives garlic, they will be protected from the vampire for the night. If a vampire is given garlic, the hunt is off.",
         "Priest": "The day after a player is killed by a vampire, the priest may resurrect that player.  This can only be done once per game.",
         "Human Person": "Humans have no special skills or abilities.",
